@@ -1,0 +1,7 @@
+C:\Users\UPN\Desktop\sem6\SEM6\bin\Debug\SEM6.exe.config
+C:\Users\UPN\Desktop\sem6\SEM6\bin\Debug\SEM6.exe
+C:\Users\UPN\Desktop\sem6\SEM6\bin\Debug\SEM6.pdb
+C:\Users\UPN\Desktop\sem6\SEM6\obj\Debug\SEM6.csproj.AssemblyReference.cache
+C:\Users\UPN\Desktop\sem6\SEM6\obj\Debug\SEM6.csproj.CoreCompileInputs.cache
+C:\Users\UPN\Desktop\sem6\SEM6\obj\Debug\SEM6.exe
+C:\Users\UPN\Desktop\sem6\SEM6\obj\Debug\SEM6.pdb
